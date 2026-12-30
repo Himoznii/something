@@ -1,0 +1,36 @@
+   Compiling pc_check v0.1.0 (C:\Users\aleks\Downloads\pc_check_rust\pc_check)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.43s
+     Running `target\debug\pc_check.exe`
+msg 0x0024
+msg 0x0081
+msg 0x0083
+msg 0x0001
+msg 0x0046
+msg 0x0083
+msg 0x0046
+msg 0x001C
+msg 0x0086
+msg 0x007F
+msg 0x007F
+msg 0x007F
+msg 0x0006
+msg 0x0281
+msg 0x0282
+msg 0x0007
+msg 0x0047
+msg 0x0003
+msg 0x0005
+msg 0x0018
+msg 0x0046
+msg 0x0085
+msg 0x0014
+msg 0x0047
+msg 0x0005
+msg 0x0003
+msg 0x031F
+msg 0x0024
+msg 0x000F
+
+thread 'main' (25960) has overflowed its stack
+
+error: process didn't exit successfully: `target\debug\pc_check.exe` (exit code: 0xc000041d)
